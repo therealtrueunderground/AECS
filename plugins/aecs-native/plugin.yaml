@@ -1,0 +1,8 @@
+name: aecs-native
+version: "0.1.0"
+description: "Stage, approve and control a session-bound AECS run from Hermes chat."
+provides_tools:
+  - aecs_native_plan
+provides_hooks:
+  - pre_llm_call
+  - pre_tool_call

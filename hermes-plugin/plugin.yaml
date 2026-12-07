@@ -1,0 +1,5 @@
+name: aecs-gate
+version: "0.1.0"
+description: "Request continuation when the AECS gate is not PASS."
+provides_hooks:
+  - pre_verify
